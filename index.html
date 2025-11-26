@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notepad</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="script2.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1> Notepad</h1>
+        
+       
+                <form class="note-update-section">
+            <input type="hidden" id="note-id" name="id">
+            <input id="update-note-title" type="text" name="title">
+            <textarea id="update-note-content" name="content"></textarea>
+            <button type="submit" onclick="updateNote(event)">Save</button>
+        </form>
+
+        <form action="" method="get" id="search-form">
+        <div class="search-section">
+            <input type="text" id="search-input" placeholder="Search" name="search" value="">
+            <button id="search-btn" type="submit">Search</button>
+            
+        </div>
+        </form>
+        <form class="note-input-section">
+            <input type="text" id="new-note-title"  name="title">
+            <textarea id="new-note-content"  name="content"></textarea>
+            <button id="add-note-btn" type="submit">Create Note</button>
+        </form>
+        
+        <ul id="notes-list">
+          
+        </ul>
+
+    </div>
+
+</body>
+
+</html>
